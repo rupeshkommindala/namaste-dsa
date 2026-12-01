@@ -18,5 +18,5 @@ var search = function (arr, target) {
 };
 
 let nums = [-1, 0, 3, 5, 9, 12];
-let result = search(nums, 9);
-console.log(result);
+let res = search(nums, 9);
+console.log(res);
