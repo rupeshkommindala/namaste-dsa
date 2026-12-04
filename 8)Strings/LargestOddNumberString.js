@@ -13,5 +13,5 @@ var largestOddNumber = function (s) {
 };
 
 let num = "35427";
-let result = largestOddNumber(num);
-console.log(result);
+let res = largestOddNumber(num);
+console.log(res);
