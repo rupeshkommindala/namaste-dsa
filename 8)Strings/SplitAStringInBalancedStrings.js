@@ -20,8 +20,8 @@ var balancedStringSplit = function (s) {
   return count;
 };
 
-let s = "LLLLRRRR";
-let res1 = balancedStringSplit(s);
+let s1 = "RLRRRLLRLL";
+let res1 = balancedStringSplit(s1);
 console.log(res1);
 
 // (Way-02) (Interview-friendly) (TC:O(n), SC:O(1))
@@ -41,6 +41,6 @@ var balancedStringSplit2 = function (s) {
   return count;
 };
 
-let s2 = "LLLLRRRR";
+let s2 = "RLRRRLLRLL";
 let res2 = balancedStringSplit2(s2);
 console.log(res2);
