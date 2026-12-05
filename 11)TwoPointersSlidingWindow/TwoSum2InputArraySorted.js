@@ -16,7 +16,7 @@ var twoSum = function (nums, target) {
   }
 };
 
-let nums = [2, 7, 11, 15];
-let target = 9;
+let nums = [2, 3, 4];
+let target = 6;
 let res = twoSum(nums, target);
 console.log(res);
