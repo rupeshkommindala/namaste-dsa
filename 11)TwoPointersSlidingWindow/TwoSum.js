@@ -4,15 +4,16 @@
 var twoSum1 = function (nums, target) {
   for (let i = 0; i < nums.length - 1; i++) {
     for (let j = i + 1; j < nums.length; j++) {
-      if (nums[i] + nums[j] === target) {
+      let sum = nums[i] + nums[j];
+      if (sum === target) {
         return [i, j];
       }
     }
   }
 };
 
-let nums1 = [3, 2, 4];
-let result1 = twoSum1(nums1, 6);
+let nums1 = [2, 7, 11, 15];
+let result1 = twoSum1(nums1, 9);
 console.log(result1);
 
 // Optimized Solution (TC:O(n), SC:O(n))
@@ -29,6 +30,6 @@ var twoSum2 = function (nums, target) {
   }
 };
 
-let nums2 = [3, 2, 4];
-let result2 = twoSum2(nums2, 6);
+let nums2 = [2, 7, 11, 15];
+let result2 = twoSum2(nums2, 9);
 console.log(result2);
