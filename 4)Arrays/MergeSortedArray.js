@@ -1,6 +1,5 @@
 // Merge Sorted Array (LC:88)
 
-// Main Goal
 /**
  * We have to merge these two Arrays
  * and they should remain in a sorted order.
@@ -46,7 +45,7 @@ console.log(res1);
 /**
  * If I start filling the elements from starting
  * then I will lose these elements.
- * so that's why I'm going to fill the elements in 
+ * so that's why I'm going to fill the elements in
  * reverse order(from backwards).
  */
 var merge2 = function (nums1, m, nums2, n) {
