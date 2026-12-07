@@ -53,3 +53,4 @@ console.log(obj.name);
 console.log(obj.age);
 console.log(obj.city);
 console.log(obj.arr);
+console.log(obj.bool);
