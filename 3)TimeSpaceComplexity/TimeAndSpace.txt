@@ -4,6 +4,7 @@
 # Time Complexity is the best way to measure the efficiency of an Algorithm.
 # Time taken is not the right way to define the efficiency of an Algorithm.
 # Low Time Complexity => Better Speed.
+# Low Time Complexity means Better Speed.
 # Binary Search >>>> Linear Search.
 # Linear Search is very very slow.
 # Binary Search is speed efficient.
