@@ -1,46 +1,46 @@
-# Namaste DSA 
-# Zero to Hero
-# Basics to Advanced
-# DSA will be a piece of cake for you if you follow this series
-# Make your own notes
-# Write your own code
-# Always the primary source should be your own notes and your own code
-# Spaced Repetition
-# Solve Random Questions
-# Habit, Cult, Lifestyle
-# DSA is tricky
-# DSA is tough a little
-# DSA is very very long journey
-# In this course we will be using JavaScript
-# But why JavaScript=> JS is very very easy language 
-# JavaScript is the most popular programming language in the world and it is widely used
-# Just go to any company and ask them they would be using JavaScript on production
-# DSA is all about Approach, Solution, Time Complexity & Space Complexity 
-# Don't try to take shortcut
-# If you take shortcut, you fail
-# Data Structures will be a piece of cake for you and you will never fail in an interview
-# Never chase Interviews 
-# We will chase understanding DSA
-# Understand DSA it takes time
-# Understanding one problem at a time
-# Understanding Data Structures and Algorithms
-# DSA is Language Agnostic
-# We can do DSA in any language
-# DSA does not care in which language you solve the problem
-# Because the approach to solving the problem remains the same
-# Once you know DSA you will have Immense Confidence
+# Namaste DSA.
+# Zero to Hero.
+# Basics to Advanced.
+# DSA will be a piece of cake for you if you follow this series.
+# Make your own notes.
+# Write your own code.
+# Always the primary source should be your own notes and your own code.
+# Spaced Repetition.
+# Solve Random Questions.
+# Habit, Cult, Lifestyle.
+# DSA is tricky.
+# DSA is tough a little.
+# DSA is very very long journey.
+# In this course we will be using JavaScript.
+# But why JavaScript=> JS is very very easy language.
+# JavaScript is the most popular programming language in the world and it is widely used.
+# Just go to any company and ask them they would be using JavaScript on production.
+# DSA is all about Approach, Solution, Time Complexity & Space Complexity.
+# Don't try to take shortcut.
+# If you take shortcut, you fail.
+# Data Structures will be a piece of cake for you and you will never fail in an interview.
+# Never chase Interviews.
+# We will chase understanding DSA.
+# Understand DSA it takes time.
+# Understanding one problem at a time.
+# Understanding Data Structures and Algorithms.
+# DSA is Language Agnostic.
+# We can do DSA in any language.
+# DSA does not care in which language you solve the problem.
+# Because the approach to solving the problem remains the same.
+# Once you know DSA you will have Immense Confidence.
 # DSA is all about giving it time, Can you focus and study?
-# Once you Understand DSA Interviews are very easy
-# When you solve DSA problems it gives you a lot of happiness
-# You will feel happy when you solve DSA Problems
-# You will only understand DSA, if you give it time
-# DSA is very equivalent to Body Building/Muscle Building
-# Interviewers don't care in which language you solve the problem
-# Interviewers care about
-#   => How you are approaching the problem 
+# Once you Understand DSA Interviews are very easy.
+# When you solve DSA problems it gives you a lot of happiness.
+# You will feel happy when you solve DSA Problems.
+# You will only understand DSA, if you give it time.
+# DSA is very equivalent to Body Building/Muscle Building.
+# Interviewers don't care in which language you solve the problem.
+# Interviewers care about,
+#   => How you are approaching the problem.
 #   => Can you develop the solution?
 #   => Can you optimise the solution?
 #   => Can you tell the Time and Space Complexity of it?
-#   => And then may be write the pseudocode
-# Code comes secondary
-# Language is the last part of it
+#   => And then may be write the pseudocode.
+# Code comes secondary.
+# Language is the last part of it.
