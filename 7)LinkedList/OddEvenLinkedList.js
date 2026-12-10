@@ -2,7 +2,7 @@
 
 // Optimized Solution (TC:O(n), SC:O(1))
 var oddEvenList = function (head) {
-  if (!head) {
+  if (!head || !head.next) {
     return head;
   }
 
@@ -21,7 +21,7 @@ var oddEvenList = function (head) {
 
 // Optimized Solution (TC:O(n), SC:O(1))
 var oddEvenList = function (head) {
-  if (!head || !head.next) {
+  if (head === null || head.next === null) {
     return head;
   }
 
@@ -37,4 +37,3 @@ var oddEvenList = function (head) {
   odd.next = evenStart;
   return head;
 };
-
