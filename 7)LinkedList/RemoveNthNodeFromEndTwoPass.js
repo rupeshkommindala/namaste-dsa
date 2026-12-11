@@ -5,10 +5,9 @@ var removeNthFromEndLL = function (head, n) {
   let sentinel = new ListNode();
   sentinel.next = head;
   let length = 0;
-  let curr=head;
-  while (curr) {
+  while (head) {
     length++;
-    curr = curr.next;
+    head = head.next;
   }
   let prevPos = length - n;
   let prev = sentinel;
