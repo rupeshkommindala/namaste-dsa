@@ -19,7 +19,7 @@ var hasCycle = function (head) {
 
 // Optimized Solution (TC:O(n), SC:O(1))
 var hasCycle = function (head) {
-  if (!head) {
+  if (head === null || head.next === null) {
     return false;
   }
   let slow = head;
