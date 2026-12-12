@@ -4,15 +4,15 @@
 var removeNthFromEnd = function (head, n) {
   let sentinel = new ListNode();
   sentinel.next = head;
-  let f = sentinel;
+  let first = sentinel;
   for (let i = 0; i < n; i++) {
-    f = f.next;
+    first = first.next;
   }
-  let s = sentinel;
-  while (f.next) {
-    s = s.next;
-    f = f.next;
+  let second = sentinel;
+  while (first.next) {
+    first = first.next;
+    second = second.next;
   }
-  s.next = s.next.next;
+  second.next = second.next.next;
   return sentinel.next;
 };
