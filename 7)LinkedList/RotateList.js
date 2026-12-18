@@ -12,17 +12,17 @@ var rotateRight = function (head, k) {
     curr = curr.next;
   }
   k = k % length;
-  let s = head;
-  let f = head;
+  let first = head;
   for (let i = 0; i < k; i++) {
-    f = f.next;
+    first = first.next;
   }
-  while (f.next) {
-    s = s.next;
-    f = f.next;
+  let second = head;
+  while (first.next) {
+    first = first.next;
+    second = second.next;
   }
-  f.next = head;
-  let newHead = s.next;
-  s.next = null;
+  first.next = head;
+  let newHead = second.next;
+  second.next = null;
   return newHead;
 };
