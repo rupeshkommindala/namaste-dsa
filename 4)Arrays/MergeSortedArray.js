@@ -44,7 +44,7 @@ console.log(res1);
 // Optimized Solution (TC:O(m+n), SC:O(1))
 /**
  * If I start filling the elements from starting
- * then I will lose these elements.
+ * then I will lose these(nums1) elements.
  * so that's why I'm going to fill the elements in
  * reverse order(from backwards).
  */
