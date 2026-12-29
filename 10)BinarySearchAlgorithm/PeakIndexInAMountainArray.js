@@ -6,7 +6,7 @@ var peakIndexInMountainArray1 = function (arr) {
   let r = arr.length - 1;
   while (l < r) {
     let m = l + Math.floor((r - l) / 2);
-    if (arr[m + 1] > arr[m]) {
+    if (arr[m] < arr[m + 1]) {
       l = m + 1;
     } else {
       r = m;
@@ -15,7 +15,7 @@ var peakIndexInMountainArray1 = function (arr) {
   return r; // return l also works
 };
 
-let arr1 = [0, 2, 1, 0];
+let arr1 = [0, 10, 5, 2];
 let res1 = peakIndexInMountainArray1(arr1);
 console.log(res1);
 
@@ -28,7 +28,7 @@ var peakIndexInMountainArray2 = function (arr) {
   }
 };
 
-let nums2 = [0, 2, 1, 0];
+let nums2 = [0, 10, 5, 2];
 let res2 = peakIndexInMountainArray2(nums2);
 console.log(res2);
 
@@ -45,6 +45,6 @@ var peakIndexInMountainArray3 = function (arr) {
   return index;
 };
 
-let nums3 = [0, 2, 1, 0];
+let nums3 = [0, 10, 5, 2];
 let res3 = peakIndexInMountainArray3(nums3);
 console.log(res3);

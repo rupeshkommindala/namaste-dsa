@@ -23,33 +23,32 @@ let res1 = searchRange(nums, 8);
 console.log(res1);
 
 // Optimized Solution (TC:O(logn), SC:O(1))
-var searchRange2 = function (nums, target) {
+var searchRange2 = function (arr, target) {
   let l = 0;
-  let r = nums.length - 1;
+  let r = arr.length - 1;
   let ans = [-1, -1];
   while (l < r) {
     let m = l + Math.floor((r - l) / 2);
-    if (nums[m] < target) {
+    if (arr[m] < target) {
       l = m + 1;
     } else {
       r = m;
     }
   }
-  if (nums[r] === target) {
+  if (arr[r] === target) {
     ans[0] = r;
   }
-
   l = 0;
-  r = nums.length - 1;
+  r = arr.length - 1;
   while (l < r) {
     let m = l + Math.ceil((r - l) / 2);
-    if (nums[m] > target) {
+    if (arr[m] > target) {
       r = m - 1;
     } else {
       l = m;
     }
   }
-  if (nums[l] === target) {
+  if (arr[l] === target) {
     ans[1] = l;
   }
   return ans;
