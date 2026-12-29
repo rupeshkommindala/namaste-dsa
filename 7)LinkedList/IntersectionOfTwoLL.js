@@ -1,6 +1,6 @@
 // Intersection of Two Linked Lists (LC:160)
 
-// Brute Force Solution (TC:O(m*n), SC:O(1))
+// Brute Force Solution (TC:O(m*n) if(m===n)=>O(n^2), SC:O(1))
 var getIntersectionNode = function (headA, headB) {
   let curr1 = headA;
   while (curr1) {

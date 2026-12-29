@@ -5,6 +5,7 @@ var rotateRight = function (head, k) {
   if (!head || !head.next) {
     return head;
   }
+  
   let length = 0;
   let curr = head;
   while (curr) {

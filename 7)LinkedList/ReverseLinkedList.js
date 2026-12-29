@@ -5,7 +5,7 @@
  * value and also we have to store the next value.
  */
 
-// (Way-01) Optimized Solution (TC:O(n), SC:O(1))
+// (Way-1) Optimized Solution (TC:O(n), SC:O(1))
 var reverseList = function (head) {
   let prev = null;
   let curr = head;
@@ -19,7 +19,7 @@ var reverseList = function (head) {
   return head;
 };
 
-// (Way-02) Optimized Solution(Interview-Friendly) (TC:O(n), SC:O(1))
+// (Way-2) Optimized Solution(Interview-Friendly) (TC:O(n), SC:O(1))
 var reverseList = function (head) {
   let prev = null;
   let curr = head;

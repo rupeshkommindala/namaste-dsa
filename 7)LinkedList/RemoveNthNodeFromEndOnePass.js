@@ -4,6 +4,7 @@
 var removeNthFromEnd = function (head, n) {
   let sentinel = new ListNode();
   sentinel.next = head;
+
   let first = sentinel;
   for (let i = 0; i < n; i++) {
     first = first.next;
