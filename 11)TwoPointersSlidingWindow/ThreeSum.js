@@ -48,3 +48,4 @@ var findClosestElements = function(arr, k, x) {
     }
     return arr.slice(l,l+k);
 };
+
