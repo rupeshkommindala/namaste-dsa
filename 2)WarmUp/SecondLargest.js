@@ -23,6 +23,6 @@ function secondLargestNumber(arr) {
   return secondLargest;
 }
 
-let arr = [10, 20, 20];
+let arr = [5, 10, 10];
 let result = secondLargestNumber(arr);
 console.log(result);
